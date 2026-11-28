@@ -7,6 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="style.css">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Camila Paz Ávila — Portafolio">
@@ -38,6 +40,49 @@
       <div class="hero__blob" aria-hidden="true"></div>
       <div class="hero__stars" aria-hidden="true"></div>
       <div class="bubble bubble--hero" data-speed="0.35" aria-hidden="true"></div>
+      <svg class="hero__bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB8E3"/><stop offset=".55" stop-color="#F10291"/><stop offset="1" stop-color="#89235B"/></linearGradient>
+          <linearGradient id="gSoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3F2"/><stop offset="1" stop-color="#FFB8E3"/></linearGradient>
+          <radialGradient id="gGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F10291" stop-opacity=".55"/><stop offset="1" stop-color="#F10291" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="#250209"/>
+        <ellipse cx="1050" cy="330" rx="520" ry="420" fill="url(#gGlow)"/>
+        <ellipse cx="120" cy="760" rx="420" ry="260" fill="#89235B" opacity=".55"/>
+        <path d="M0 0H190C160 50 175 110 105 165C55 205 20 250 0 310Z" fill="url(#gPink)" opacity=".9"/>
+        <path d="M0 0H110C90 40 100 80 50 120C25 145 10 170 0 200Z" fill="#FFB8E3" opacity=".6"/>
+        <path d="M1440 130C1340 150 1290 250 1330 340C1370 430 1440 440 1440 440Z" fill="url(#gSoft)" opacity=".85"/>
+        <path d="M-40 520C260 430 520 640 820 560C1120 480 1260 560 1480 470" fill="none" stroke="#F10291" stroke-opacity=".35" stroke-width="2"/>
+        <path d="M-40 580C300 500 540 700 860 620C1140 550 1280 620 1480 540" fill="none" stroke="#FFB8E3" stroke-opacity=".25" stroke-width="1.5"/>
+      </svg>
+      <div class="hero__art" id="heroArt" aria-hidden="true">
+        <svg class="orbit orbit--a" viewBox="0 0 600 600"><ellipse cx="300" cy="300" rx="290" ry="105" fill="none" stroke="#FFB8E3" stroke-opacity=".7" stroke-width="2" transform="rotate(-18 300 300)"/></svg>
+        <svg class="orbit orbit--b" viewBox="0 0 600 600"><ellipse cx="300" cy="300" rx="250" ry="80" fill="none" stroke="#FFF3F2" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 9" transform="rotate(24 300 300)"/></svg>
+        <div class="star3d" id="star3d">
+          <svg viewBox="0 0 400 400">
+            <defs>
+              <linearGradient id="gShine" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <radialGradient id="gCore" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#FFB8E3" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g stroke="#FFF3F2" stroke-opacity=".7" stroke-width="1.5" stroke-linejoin="round">
+              <polygon points="200,200 200,10 240,160" fill="#FFE3F3"/>
+              <polygon points="200,200 240,160 390,200" fill="#FF6BC2"/>
+              <polygon points="200,200 390,200 240,240" fill="#F10291"/>
+              <polygon points="200,200 240,240 200,390" fill="#A4005F"/>
+              <polygon points="200,200 200,390 160,240" fill="#D4007F"/>
+              <polygon points="200,200 160,240 10,200" fill="#FF8FD0"/>
+              <polygon points="200,200 10,200 160,160" fill="#FFB8E3"/>
+              <polygon points="200,200 160,160 200,10" fill="#FFD6EC"/>
+            </g>
+            <polygon points="200,10 240,160 390,200 240,240 200,390 160,240 10,200 160,160" fill="url(#gShine)"/>
+            <circle cx="200" cy="200" r="46" fill="url(#gCore)"/>
+          </svg>
+        </div>
+        <span class="sphere sphere--1"></span><span class="sphere sphere--2"></span><span class="sphere sphere--3"></span>
+        <div class="codecard"><span></span><b>&lt; /&gt;</b></div>
+        <i class="sp sp--1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7 17 11.2 24 12C17 12.8 12.8 17 12 24C11.2 17 7 12.8 0 12C7 11.2 11.2 7 12 0Z" fill="#FFB8E3"/></svg></i><i class="sp sp--2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7 17 11.2 24 12C17 12.8 12.8 17 12 24C11.2 17 7 12.8 0 12C7 11.2 11.2 7 12 0Z" fill="#F10291"/></svg></i><i class="sp sp--3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7 17 11.2 24 12C17 12.8 12.8 17 12 24C11.2 17 7 12.8 0 12C7 11.2 11.2 7 12 0Z" fill="#FFF3F2"/></svg></i><i class="sp sp--4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.8 7 17 11.2 24 12C17 12.8 12.8 17 12 24C11.2 17 7 12.8 0 12C7 11.2 11.2 7 12 0Z" fill="#FFB8E3"/></svg></i>
+      </div>
+
 
       <div class="hero__text">
         <p class="eyebrow">Portafolio</p>
@@ -69,6 +114,12 @@
           <p class="pin-card__title">Proyecto freelance</p>
         </div>
       </div>
+
+      <svg class="hero__wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 120C200 40 380 190 640 130C900 70 1100 20 1440 110V220H0Z" fill="#FF6BC2" opacity=".55"/>
+        <path d="M0 150C240 90 420 210 700 160C980 110 1180 70 1440 150V220H0Z" fill="#FFD9EE"/>
+        <path d="M0 190C260 150 460 230 760 195C1040 160 1240 140 1440 190V220H0Z" fill="#FFE9F5"/>
+      </svg>
     </section>
 
     <!-- SOBRE MÍ -->
@@ -153,6 +204,13 @@
     <button class="filter-btn" data-filter="juegos">Videojuegos y 3D</button>
     <button class="filter-btn" data-filter="ia">IA y embebidos</button>
     <button class="filter-btn" data-filter="web">Web</button>
+  </div>
+
+  <div class="stage" id="stage" tabindex="0" aria-label="Carrusel de proyectos. Usa las flechas del teclado para moverte.">
+    <div class="track" id="track"></div>
+    <button class="arrow arrow--prev" id="prevBtn" aria-label="Proyecto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="arrow arrow--next" id="nextBtn" aria-label="Proyecto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <p class="counter" id="counter" aria-live="polite"></p>
   </div>
 
   <div class="projects-grid" id="projectsGrid">
@@ -387,6 +445,14 @@
     <!-- HERRAMIENTAS -->
     <section id="herramientas" class="section section--gold">
       <div class="bubble bubble--tools" data-speed="-0.4" aria-hidden="true"></div>
+      <svg class="cubes" viewBox="0 0 260 260" aria-hidden="true">
+        <g stroke="#FFF3F2" stroke-opacity=".8" stroke-width="1.5" stroke-linejoin="round">
+          <g><polygon points="130,60 175,84 130,108 85,84" fill="#FFE3F3"/><polygon points="85,84 130,108 130,160 85,136" fill="#F10291"/><polygon points="175,84 130,108 130,160 175,136" fill="#A94ACE"/></g>
+          <g transform="translate(60 70)"><polygon points="130,60 175,84 130,108 85,84" fill="#FFD1EA"/><polygon points="85,84 130,108 130,160 85,136" fill="#D4007F"/><polygon points="175,84 130,108 130,160 175,136" fill="#89235B"/></g>
+          <g transform="translate(-50 60)"><polygon points="130,60 175,84 130,108 85,84" fill="#FFB8E3"/><polygon points="85,84 130,108 130,160 85,136" fill="#FF6BC2"/><polygon points="175,84 130,108 130,160 175,136" fill="#F10291"/></g>
+          <g transform="translate(10 -30)"><polygon points="130,60 175,84 130,108 85,84" fill="#FFF3F2"/><polygon points="85,84 130,108 130,160 85,136" fill="#FFB8E3"/><polygon points="175,84 130,108 130,160 175,136" fill="#FF6BC2"/></g>
+        </g>
+      </svg>
       <p class="section__eyebrow">03 — herramientas</p>
       <h2 class="section__title">Lo que uso para crear</h2>
       <div class="tools-grid">
@@ -438,17 +504,54 @@
     <!-- CONTACTO -->
     <section id="contacto" class="section section--contact section--violet">
       <div class="bubble bubble--contact" data-speed="0.5" aria-hidden="true"></div>
-      <h2 class="section__title">Contáctame</h2>
-      <p class="contact__text">Escríbeme y armamos algo juntos.</p>
+      <svg class="contact__wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0H1440V60C1230 150 1010 20 740 80C470 140 240 30 0 100Z" fill="#FFE9F5"/>
+        <path d="M0 0H1440V30C1250 110 1020 0 760 50C500 100 250 10 0 70Z" fill="#FFD9EE" opacity=".8"/>
+      </svg>
+      <svg class="contact__curve" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 300C260 200 480 380 760 300C1040 220 1240 330 1460 250" fill="none" stroke="#F10291" stroke-opacity=".5" stroke-width="2"/>
+        <path d="M-20 340C300 250 500 400 800 340C1080 280 1260 370 1460 300" fill="none" stroke="#FFB8E3" stroke-opacity=".3" stroke-width="1.5"/>
+      </svg>
+      <span class="sphere sphere--c1" aria-hidden="true"></span><span class="sphere sphere--c2" aria-hidden="true"></span>
+      <p class="section__eyebrow">Contacto</p>
+      <h2 class="section__title">¿Creamos algo increíble <em>juntos?</em></h2>
       <div class="contact__links">
-        <a href="mailto:camiavilapaz@gmail.com" class="btn btn--outline">camiavilapaz@gmail.com</a>
-        <a href="https://github.com/xcamilaavila" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
-        <a href="https://www.linkedin.com/in/camila-paz-avila-2065803b0/" target="_blank" rel="noopener" class="btn btn--outline">LinkedIn</a>
+        <a href="mailto:camiavilapaz@gmail.com" class="btn btn--outline btn--hablemos">Hablemos <span aria-hidden="true">✦</span></a>
+        <a href="https://github.com/xcamilaavila" target="_blank" rel="noopener" class="btn btn--outline btn--icon" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a href="https://www.linkedin.com/in/camila-paz-avila-2065803b0/" target="_blank" rel="noopener" class="btn btn--outline btn--icon" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 110 4 2 2 0 010-4z"/></svg></a>
+        <a href="mailto:camiavilapaz@gmail.com" class="btn btn--outline btn--icon" aria-label="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg></a>
+        <a href="mailto:camiavilapaz@gmail.com" class="contact__mail">camiavilapaz@gmail.com</a>
+        <span class="sphere contact__orb" aria-hidden="true"></span>
       </div>
     </section>
 
   </main>
 
+
+
+  <footer class="footer">
+    <div class="footer__social">
+      <a href="https://github.com/xcamilaavila" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a href="https://www.linkedin.com/in/camila-paz-avila-2065803b0/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 110 4 2 2 0 010-4z"/></svg></a>
+      <a href="mailto:camiavilapaz@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg></a>
+    </div>
+    <p class="footer__copy">© <span id="footerYear">2026</span> Camila Paz Ávila · Ingeniería Multimedia</p>
+    <p class="footer__tag">CREA · EXPLORA · INNOVA <span>✦</span></p>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Cerrar">✕</button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__body">
+        <span class="tag" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div id="modalLink"></div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
