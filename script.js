@@ -189,12 +189,15 @@
   });
 
   /* Arrastrar con el dedo o el mouse */
-  var dragX = null, moved = false;
-  stage.addEventListener('pointerdown', function (e) { dragX = e.clientX; moved = false; });
+  var dragX = null, dragY = 0, moved = false;
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('.arrow')) return;
+    dragX = e.clientX; dragY = e.clientY; moved = false;
+  });
   stage.addEventListener('pointermove', function (e) {
     if (dragX === null) return;
-    var d = e.clientX - dragX;
-    if (Math.abs(d) > 60) { move(d < 0 ? 1 : -1); dragX = e.clientX; moved = true; }
+    var d = e.clientX - dragX, dy = Math.abs(e.clientY - dragY);
+    if (Math.abs(d) > 60 && Math.abs(d) > dy * 1.5) { move(d < 0 ? 1 : -1); dragX = e.clientX; moved = true; }
   });
   function endDrag() { dragX = null; }
   stage.addEventListener('pointerup', endDrag);

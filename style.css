@@ -149,7 +149,7 @@ svg { display: block; }
 #sobre-mi { background: linear-gradient(180deg, #FFE9F5, #FFD9EE); color: var(--burg); padding: 70px 6vw 80px; }
 #proyectos { background: linear-gradient(180deg, #FFD9EE, #FFE4F2); color: var(--burg); padding: 70px 4vw 110px; }
 #herramientas { background: linear-gradient(180deg, #FFE4F2, #FFD0EA); color: var(--burg); padding: 70px 6vw 240px; }
-#sobre-mi > *, #herramientas > *, #proyectos > .section__eyebrow, #proyectos > .section__title, #proyectos > .filters { position: relative; z-index: 2; max-width: 1240px; margin-left: auto; margin-right: auto; }
+#sobre-mi > *, #herramientas > *, #proyectos > .section__eyebrow, #proyectos > .section__title, #proyectos > .filters { position: relative; z-index: 6; max-width: 1240px; margin-left: auto; margin-right: auto; }
 #sobre-mi::after, #herramientas::before {
   content: ""; position: absolute; border-radius: 50%; pointer-events: none;
 }
@@ -213,8 +213,8 @@ svg { display: block; }
   box-shadow: 0 40px 90px rgba(137, 35, 91, .45);
 }
 .js .projects-grid { display: none; }
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
-.filter-btn { padding: 9px 18px; border-radius: 999px; cursor: pointer; font-size: .82rem; font-weight: 700; color: var(--rasp); background: rgba(255, 255, 255, .55); border: 1px solid rgba(137, 35, 91, .3); transition: background .2s, color .2s; }
+.filters { position: relative; z-index: 6; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+.filter-btn { position: relative; z-index: 7; touch-action: manipulation; padding: 9px 18px; border-radius: 999px; cursor: pointer; font-size: .82rem; font-weight: 700; color: var(--rasp); background: rgba(255, 255, 255, .55); border: 1px solid rgba(137, 35, 91, .3); transition: background .2s, color .2s; }
 .filter-btn:hover { background: #fff; }
 .filter-btn.active { background: linear-gradient(135deg, var(--rose), #FF5CB8); border-color: transparent; color: #fff; box-shadow: 0 6px 16px rgba(241, 2, 145, .4); }
 
@@ -226,7 +226,7 @@ svg { display: block; }
 .projects-grid .pin-card__media img, .projects-grid .pin-card__media video { width: 100%; max-height: 300px; object-fit: contain; display: block; }
 
 /* Carrusel 3D */
-.stage { --cw: 310px; --ch: 450px; position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; height: calc(var(--ch) + 80px); perspective: 1500px; outline: none; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.stage { z-index: 1 !important; --cw: 310px; --ch: 450px; position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; height: calc(var(--ch) + 80px); perspective: 1500px; outline: none; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .stage:focus-visible { box-shadow: 0 0 0 3px rgba(255, 184, 227, .8); border-radius: 30px; }
 .track { position: absolute; inset: 0 0 80px 0; transform-style: preserve-3d; }
 .slide {
