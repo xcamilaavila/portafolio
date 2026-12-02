@@ -149,7 +149,7 @@
     var n = visible.length;
     items.forEach(function (it) {
       var pos = visible.indexOf(it), s = it.slide, v = $('video', s);
-      if (pos < 0) { s.style.display = 'none'; if (v) v.pause(); return; }
+      if (pos < 0) { s.style.display = 'none'; s.classList.remove('is-active'); if (v) v.pause(); return; }
       s.style.display = '';
       var off = pos - cur, ab = Math.abs(off);
       var far = ab > 3;
