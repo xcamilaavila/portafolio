@@ -242,5 +242,41 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
 
   var fy = $('#footerYear'); if (fy) fy.textContent = new Date().getFullYear();
+
+  /* Formulario de contacto */
+  (function () {
+    var form = $('#contactForm'); if (!form) return;
+    var status = $('#cformStatus'), btn = form.querySelector('button[type=submit]');
+    var TO = 'camiavilapaz@gmail.com';
+    function say(t, cls) { status.textContent = t; status.className = 'cform__status ' + (cls || ''); }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = form.elements, ok = true;
+      ['name', 'email', 'message'].forEach(function (n) {
+        var el = f[n], v = (el.value || '').trim(), bad = !v || (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+        el.classList.toggle('is-bad', bad); if (bad) ok = false;
+      });
+      if (!ok) { say('Revisa los campos marcados.', 'is-err'); return; }
+      if (f.botcheck.checked) return;
+      var key = f.access_key.value;
+      if (!key || key.indexOf('PEGA_AQUI') === 0) {
+        window.location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Mensaje desde tu portafolio') +
+          '&body=' + encodeURIComponent(f.message.value + '\n\n' + f.name.value + ' (' + f.email.value + ')');
+        return;
+      }
+      btn.disabled = true; say('Enviando…');
+      fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ access_key: key, subject: f.subject.value, from_name: f.from_name.value,
+          name: f.name.value.trim(), email: f.email.value.trim(), message: f.message.value.trim() }) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d && d.success) { form.reset(); say('¡Gracias! Tu mensaje llegó, te respondo pronto ✦', 'is-ok'); }
+          else { say('No se pudo enviar. Escríbeme a ' + TO, 'is-err'); }
+        })
+        .catch(function () { say('No se pudo enviar. Escríbeme a ' + TO, 'is-err'); })
+        .then(function () { btn.disabled = false; });
+    });
+    form.addEventListener('input', function (e) { e.target.classList && e.target.classList.remove('is-bad'); });
+  })();
   applyFilter('all');
 })();
